@@ -20,7 +20,7 @@ function Analyze() {
   const fetchCandidates = async () => {
     try {
       const res = await axios.get(
-        "http://localhost:5000/api/candidates"
+        "https://ai-resume-backend-w4q1.onrender.com/api/candidates"
       );
 
       setCandidates(res.data);
@@ -43,7 +43,7 @@ function Analyze() {
       );
 
       const res = await axios.post(
-        "http://localhost:5000/api/ai/analyze",
+        "https://ai-resume-backend-w4q1.onrender.com/api/ai/analyze",
         {
           candidate,
           requiredSkills: requiredSkills.split(","),

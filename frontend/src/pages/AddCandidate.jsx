@@ -28,7 +28,7 @@ function AddCandidate() {
       };
 
       await axios.post(
-        "http://localhost:5000/api/candidates",
+        "https://ai-resume-backend-w4q1.onrender.com/api/candidates",
         payload
       );
 
